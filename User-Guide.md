@@ -1,17 +1,5 @@
 # DataLinkDuckDB Plugin User Guide
 
-## Table of Contents
-1. [Introduction](#introduction)
-2. [Installation](#installation)
-3. [Getting Started](#getting-started)
-4. [C++ Usage](#c-usage)
-5. [Blueprint Usage](#blueprint-usage)
-6. [Database Operations](#database-operations)
-7. [Advanced Features](#advanced-features)
-8. [Best Practices](#best-practices)
-9. [Troubleshooting](#troubleshooting)
-10. [API Reference](#api-reference)
-
 ## Introduction
 
 The DataLinkDuckDB plugin integrates DuckDB, a high-performance analytical database, into Unreal Engine 5. DuckDB is perfect for:
